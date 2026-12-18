@@ -1,2 +1,21 @@
 __pycache__/
 *.py[cod]
+
+# Private runtime files: never commit personal data or credentials.
+/local-data/
+/knowledge/
+/outputs/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.age
+*.key
+*.pem
+*.p12
+*.pfx
